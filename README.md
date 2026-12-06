@@ -1,0 +1,1 @@
+# LogiTalk_pryklad_nd-12
